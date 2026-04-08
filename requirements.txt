@@ -1,0 +1,6 @@
+pandas
+ipykernel
+nbformat
+scipy
+matplotlib
+seaborn
